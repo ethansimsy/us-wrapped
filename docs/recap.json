@@ -1,0 +1,242 @@
+{
+  "year": "2026",
+  "names": "Ethan & Callum",
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "For Callum",
+      "title": "Us,\nwrapped.",
+      "subtitle": "The little things, the big things, and everything in between."
+    },
+    {
+        "type": "heartbeat",
+        "eyebrow": "Something you've had all year",
+        "title": "It's always been yours.",
+        "message": "You've got my heart.",
+        "secret": "Before you, I never quite understood what it meant to feel completely at home with another person. Now I do, and I never want to lose that feeling."
+    },
+    {
+      "type": "number",
+      "eyebrow": "Together",
+      "value": "—",
+      "unit": "days together",
+      "title": "And I'd choose every one again.",
+      "body": "That's a long time.",
+      "startDate": "2026-02-01",
+      "endDate": "2026-12-31"
+    },
+    {
+        "type": "photo",
+        "eyebrow": "A moment to keep",
+        "title": "One of my favourite days.",
+        "image": "first-date.jpg",
+        "caption": "Our first getaway together.",
+        "body": "A trip of a lifetime, Skipton will always be my favourite memory of us."
+    },
+    {
+        "type": "world",
+        "eyebrow": "Everywhere with you",
+        "title": "Our little world.",
+        "locations": [
+            {
+                "name": "Skipton",
+                "x": 22,
+                "y": 22,
+                "image": "first-date.jpg",
+                "body": "Our first little escape together. Somewhere I'll always associate with being happy with you."
+            },
+            {
+                "name": "Sheffield",
+                "x": 43,
+                "y": 76,
+                "image": "sheffield.jpg",
+                "body": "A place that means something completely different to me now, all because of you."
+            },
+            {
+                "name": "Scunthorpe",
+                "x": 79,
+                "y": 43,
+                "image": "matchday.jpg",
+                "body": "Sometimes the best memories aren't made far away from home. They're made with the right person."
+            }
+        ]
+    },
+    {
+      "type": "stats",
+      "eyebrow": "The year in numbers",
+      "title": "All the little things.",
+      "items": [
+        {"value": "142", "label": "Photos together"},
+        {"value": "466,560", "label": "Minutes Together"},
+        {"value": "12", "label": "Matchdays together"},
+        {"value": "#1", "label": "Favourite Person"}
+      ]
+    },
+    {
+      "type": "memories",
+      "eyebrow": "Looking back",
+      "title": "Our top three.",
+      "items": [
+        {
+            "title": "Our first getaway",
+            "body": "Skipton was when I realised just how happy I am when it's only the two of us. I'd give anything to relive those moments again."
+        },
+        {
+            "title": "Changing the past",
+            "body": "You helped me find happiness somewhere I thought I'd lost it. That meant more to me than I think you'll ever realise."
+        },
+        {
+            "title": "The ordinary days",
+            "body": "Some of my favourite memories aren't the big adventures, but the days spent laughing, cuddling and simply being with you. Those are the moments that make me feel at home."
+        }
+    ]
+    },
+     {
+        "type": "constellation",
+        "eyebrow": "Written in the stars",
+        "title": "Our little universe.",
+        "items": [
+            {
+                "title": "Where it all began",
+                "body": "The 1st of February. A day that changed my life in the best possible way.",
+                "image": "first-pic.jpg"
+            },
+            {
+                "title": "Skipton",
+                "body": "Our first getaway, and a memory I'd give anything to experience for the first time again.",
+                "image": "first-date.jpg"
+            },
+            {
+                "title": "Sheffield",
+                "body": "You gave me happier memories in a place I never thought I'd love again.",
+                "image": "sheffield.jpg"
+            },
+            {
+                "title": "Our matchdays",
+                "body": "Sharing something I love with someone I love.",
+                "image": "matchday.jpg"
+            },
+            {
+                "title": "The little things",
+                "body": "Every cuddle, every laugh and every moment spent doing absolutely nothing together.",
+                "image": "cuddles.jpg"
+            },
+            {
+                "title": "Everything still to come",
+                "body": "My favourite part of our story is knowing that it isn't anywhere near finished.",
+                "image": "tocome.jpg"
+            }
+        ]
+    },
+    {
+      "type": "reveal",
+      "eyebrow": "The relationship awards",
+      "title": "And the award goes to…",
+      "award": "Callum",
+      "body": "Best person to do absolutely nothing with."
+    },
+    {
+        "type": "envelope",
+        "eyebrow": "Our next chapter",
+        "title": "Dear us, in 2027.",
+        "greeting": "To my favourite person,",
+        "letter": "I hope we're reading this a year from now with even more memories to look back on.\n\nI hope we've been on more adventures, laughed until we've cried and found even more little things to love about each other.\n\nWhatever next year brings, I just hope I get to experience it with you. That's all I really want.",
+        "signature": "All my love, Ethan x"
+    },
+    {
+      "type": "photo",
+      "eyebrow": "Making new memories",
+      "title": "A familiar place, a different feeling.",
+      "image": "sheffield.jpg",
+      "caption": "Sheffield, this time with you.",
+      "body": "Sheffield once held memories I wanted to leave behind. You gave me new ones that I'll always cherish."
+    },
+    {
+        "type": "scratch",
+        "eyebrow": "Something just for you",
+        "title": "A little surprise.",
+        "message": "I'd choose you again.",
+        "secret": "In every lifetime, in every version of this world, I'd still hope to find you."
+    },
+    {
+        "type": "mosaic",
+        "eyebrow": "All our little moments",
+        "title": "The bigger picture.",
+        "message": "So many little moments. So many reasons to love you. And this is only the beginning.",
+        "photos": [
+            "first-date.jpg",
+            "sheffield.jpg",
+            "cuddles.jpg",
+            "matchday.jpg",
+            "tocome.jpg",
+            "1.jpg",
+            "2.jpg",
+            "3.jpg",
+            "4.jpg",
+            "5.jpg",
+            "6.jpg",
+            "7.jpg",
+            "8.jpg",
+            "9.jpg"
+        ]
+    },
+    {
+      "type": "letter",
+      "eyebrow": "A little note",
+      "title": "Dear Callum,",
+      "body": "This year has been one I'll never forget, and that's because I got to spend it with you. From our first getaway to Skipton, to going to football together, to all the little moments where we did absolutely nothing but enjoyed each other's company, you've given me so many memories that I'll always treasure.\n\nThank you for being someone I can be completely myself around, for making me laugh and for making even the most ordinary days feel special.\n\nI don't know exactly what 2027 has in store for us, but I know there's nobody else I'd rather experience it with. Here's to more adventures, more laughter, more memories and another year of loving you.\n\nI love you, Callum. ❤️",
+      "signature": "Love, Ethan"
+    },
+    {
+        "type": "rewind",
+        "eyebrow": "If we could turn back time",
+        "title": "Let's do it all again.",
+        "photos": [
+            {
+                "image": "cuddles.jpg"
+            },
+            {
+                "image": "first-date.jpg"
+            },
+            {
+                "image": "matchday.jpg"
+            },
+            {
+                "image": "sheffield.jpg"
+            },
+            {
+                "image": "first-pic.jpg",
+                "caption": "If I could relive this entire year with you, I wouldn't hesitate for a second."
+            }
+        ]
+    },
+    {
+        "type": "gifts",
+        "eyebrow": "Something to look forward to",
+        "title": "Three little promises.",
+        "items": [
+            {
+                "icon": "♡",
+                "title": "Another adventure",
+                "body": "Another little getaway together. Somewhere we can forget about everything else and just enjoy being us."
+            },
+            {
+                "icon": "✦",
+                "title": "A day that's yours",
+                "body": "An entire day planned around whatever makes you happy. You choose what we do."
+            },
+            {
+                "icon": "⚽",
+                "title": "A Newcastle match, on me",
+                "body": "A promise that I will take you to a Newcastle game next year, on me. No really, entirely on me."
+            }
+        ]
+    },
+    {
+      "type": "end",
+      "eyebrow": "The next chapter",
+      "title": "Here's to\n2027.",
+      "subtitle": "More memories. More laughs. More us."
+    }
+  ]
+}
