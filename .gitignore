@@ -1,0 +1,8 @@
+.env
+content/*
+!content/recap.example.json
+!content/photos/
+content/photos/*
+!content/photos/.gitkeep
+node_modules/
+.DS_Store

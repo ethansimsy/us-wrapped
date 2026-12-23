@@ -1,0 +1,79 @@
+{
+  "year": "2026",
+  "names": "Ethan & Callum",
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "For Callum",
+      "title": "Us,\nwrapped.",
+      "subtitle": "The little things, the big things, and everything in between."
+    },
+    {
+      "type": "number",
+      "eyebrow": "Together",
+      "value": "—",
+      "unit": "days together",
+      "title": "And I'd choose every one again.",
+      "body": "Add your relationship start date to make this number automatic.",
+      "startDate": "",
+      "endDate": "2026-12-31"
+    },
+    {
+      "type": "photo",
+      "eyebrow": "A moment to keep",
+      "title": "One of my favourite days.",
+      "image": "",
+      "caption": "Add a photo from a day you both remember.",
+      "body": "Write a little note about why it meant so much to you."
+    },
+    {
+      "type": "stats",
+      "eyebrow": "The year in numbers",
+      "title": "All the little things.",
+      "items": [
+        {"value": "—", "label": "Photos together"},
+        {"value": "—", "label": "Dates and adventures"},
+        {"value": "—", "label": "Favourite places"},
+        {"value": "∞", "label": "Reasons to smile"}
+      ]
+    },
+    {
+      "type": "memories",
+      "eyebrow": "Looking back",
+      "title": "Our top three.",
+      "items": [
+        {"title": "Your favourite memory", "body": "Add a short story about it."},
+        {"title": "The funniest moment", "body": "Add the joke or story you still laugh about."},
+        {"title": "A little moment that mattered", "body": "Add a memory that might have seemed ordinary at the time."}
+      ]
+    },
+    {
+      "type": "reveal",
+      "eyebrow": "The relationship awards",
+      "title": "And the award goes to…",
+      "award": "Callum",
+      "body": "Best person to do absolutely nothing with."
+    },
+    {
+      "type": "photo",
+      "eyebrow": "Picture perfect",
+      "title": "A photo I never get tired of.",
+      "image": "",
+      "caption": "Add your favourite photo together.",
+      "body": "A photo can say more than a whole year of words."
+    },
+    {
+      "type": "letter",
+      "eyebrow": "A little note",
+      "title": "Dear Callum,",
+      "body": "Replace this with your own message about what this year meant to you and what you hope for in the next one.",
+      "signature": "Love, Ethan"
+    },
+    {
+      "type": "end",
+      "eyebrow": "The next chapter",
+      "title": "Here's to\n2027.",
+      "subtitle": "More memories. More laughs. More us."
+    }
+  ]
+}
